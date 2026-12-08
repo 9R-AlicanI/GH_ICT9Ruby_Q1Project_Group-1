@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> OBMC GH</title>
+  <title>Contact Us | OBMC GH</title>
 
   <!-- CSS -->
   <link rel="stylesheet" href="style.css">
@@ -16,7 +16,7 @@
 </head>
 <body>
 
-   <!-- Shared Navbar (Copy this exact navbar to all 5 pages pls) -->
+  <!-- Shared Navbar (Copy this exact navbar to all 5 pages pls) -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
     <div class="container">
       <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
@@ -30,7 +30,7 @@
       <div class="collapse navbar-collapse" id="mynavbar">
         <ul class="navbar-nav me-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link active" href="index.html">Home Page</a>
+            <a class="nav-link" href="index.html">Home Page</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="courses.html">Courses Offer</a>
@@ -39,7 +39,7 @@
             <a class="nav-link" href="enroll.html">Enroll Now</a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="contact.html">Contact Us</a>
+            <a class="nav-link active" href="contact.html">Contact Us</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="aboutus.html">About the Group Member</a>
@@ -50,6 +50,7 @@
     </div>
   </nav>
 
+  <!-- Hero Section with Form & Contact Info -->
   <div class="hero-image position-relative">
     <img src="https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/9804865a-f6de-47d0-b463-c569491b9621/OBMC+MONTESSORI+FV+1+-+AY+2026+FA.jpg" alt="Hero image" class="img-fluid w-100">
 
@@ -82,10 +83,21 @@
               </div>
 
               <div class="mb-3">
+                <select class="form-select" id="campus" name="campus">
+                  <option value="greenhills" selected>Greenhills (Main Campus)</option>
+                  <option value="laspinas">Las Piñas Campus</option>
+                  <option value="fairview">Fairview Campus</option>
+                  <option value="angeles">Angeles Campus</option>
+                  <option value="staana">Sta. Ana Campus</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
                 <select class="form-select" id="subject" name="subject" required>
                   <option value="" selected disabled>Subject Dropdown...</option>
                   <option value="admissions">Admissions</option>
                   <option value="tuition">Tuition & Fees</option>
+                  <option value="tour">Campus Tour Request</option>
                   <option value="general">General Inquiry</option>
                 </select>
               </div>
@@ -113,7 +125,7 @@
               <p class="text-muted small mb-3">+63 2 8722 9720 to 26</p>
 
               <p class="fw-bold mb-1">Email:</p>
-              <p class="text-muted small mb-3">info@obmontessori.edu.ph</p>
+              <p class="text-muted small mb-3">info@obmontessori.edu.ph<br>admissions@obmontessori.edu.ph</p>
 
               <p class="fw-bold mb-1">Working Hours:</p>
               <p class="text-muted small mb-0">Mon - Fri: 8:00 AM - 4:00 PM</p>
@@ -124,10 +136,43 @@
     </div>
   </div>
 
-    <!-- Footer, pls copy this for every file, thx -->
-  <footer class="text-center text-light py-3 custom-footer">
-    © Group 1 | Grade 9 Ruby | Q2 Web Design Project
-  </footer>
+  <!-- Other Campuses Directory -->
+  <section class="container my-5">
+    <h2 class="text-primary fw-bold text-center mb-4">Our Other Campuses</h2>
+    <div class="row g-3">
+      <div class="col-md-6 col-lg-3">
+        <div class="p-3 bg-light rounded shadow-sm h-100">
+          <h5 class="fw-bold text-dark mb-1">Las Piñas Campus</h5>
+          <p class="small text-muted mb-1">BF Homes, Las Piñas City</p>
+          <p class="small text-primary mb-0">+63 (2) 8801-4589</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="p-3 bg-light rounded shadow-sm h-100">
+          <h5 class="fw-bold text-dark mb-1">Fairview Campus</h5>
+          <p class="small text-muted mb-1">Napoli St., Neapolitan, Quezon City</p>
+          <p class="small text-primary mb-0">+63 (2) 8939-1425</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="p-3 bg-light rounded shadow-sm h-100">
+          <h5 class="fw-bold text-dark mb-1">Angeles Campus</h5>
+          <p class="small text-muted mb-1">McArthur Highway, Angeles City, Pampanga</p>
+          <p class="small text-primary mb-0">+63 (45) 322-3608</p>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-3">
+        <div class="p-3 bg-light rounded shadow-sm h-100">
+          <h5 class="fw-bold text-dark mb-1">Sta. Ana Campus</h5>
+          <p class="small text-muted mb-1">2241 Pedro Gil St., Sta. Ana, Manila</p>
+          <p class="small text-primary mb-0">+63 (2) 8563-5396</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center bg-dark text-light py-3">©Blake Shalimar F. Wong | Grade 9 Ruby</footer>
 
 </body>
 </html>
